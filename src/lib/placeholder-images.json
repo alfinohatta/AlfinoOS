@@ -1,0 +1,112 @@
+{
+  "placeholderImages": [
+    {
+      "id": "avatar",
+      "description": "A placeholder avatar image for Alfino Hatta.",
+      "imageUrl": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjcxMzAzNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "bg-flow-light",
+      "description": "Abstract light flow background",
+      "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop",
+      "imageHint": "abstract light"
+    },
+    {
+      "id": "bg-flow-dark",
+      "description": "Abstract dark flow background",
+      "imageUrl": "https://images.unsplash.com/photo-1534723328310-e82dad3ee43f?q=80&w=2564&auto=format&fit=crop",
+      "imageHint": "abstract dark"
+    },
+    {
+      "id": "bg-glow-light",
+      "description": "Light glowing background",
+      "imageUrl": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?q=80&w=2620&auto=format&fit=crop",
+      "imageHint": "light glow"
+    },
+    {
+      "id": "bg-sunrise-light",
+      "description": "Sunrise background",
+      "imageUrl": "https://images.unsplash.com/photo-1723455891980-9ab5ef825536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxTdW5yaXNlJTIwSEQlMjBCQUNLR1JPVU5EfGVufDB8fHx8MTc2NzE5NDA0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sunrise landscape"
+    },
+    {
+      "id": "bg-spotlight-light",
+      "description": "Spotlight background",
+      "imageUrl": "https://images.unsplash.com/photo-1604079628040-94301bb21b91?q=80&w=2574&auto=format&fit=crop",
+      "imageHint": "spotlight abstract"
+    },
+    {
+      "id": "music-1",
+      "description": "Album cover for a pop song",
+      "imageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3AlMjBtdXNpY3xlbnwwfHx8fDE3NjcxOTY1MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pop music"
+    },
+    {
+      "id": "music-2",
+      "description": "Album cover for a rock song",
+      "imageUrl": "https://images.unsplash.com/photo-1549646075-f533f4622ef7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cm9jayUyMG11c2ljfGVufDB8fHx8MTc2NzE5NjUyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rock music"
+    },
+    {
+      "id": "music-3",
+      "description": "Album cover for an electronic song",
+      "imageUrl": "https://images.unsplash.com/photo-1618289733337-a94ee80b6a49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZWxlY3Ryb25pYyUyMG11c2ljfGVufDB8fHx8MTc2NzE5NjUyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "electronic music"
+    },
+    {
+      "id": "music-4",
+      "description": "Album cover for a hip hop song",
+      "imageUrl": "https://images.unsplash.com/photo-1647743483514-7589a2a4c250?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoaXAlMjBob3B8ZW58MHx8fHwxNzY3MTk2NTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hip hop"
+    },
+    {
+      "id": "music-5",
+      "description": "Album cover for a classical piece",
+      "imageUrl": "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjbGFzc2ljYWwlMjBtdXNpY3xlbnwwfHx8fDE3NjcxOTY1MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "classical music"
+    },
+    {
+      "id": "music-6",
+      "description": "Album cover for a jazz tune",
+      "imageUrl": "https://images.unsplash.com/photo-1612016410921-264f6afed556?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxqYXp6JTIwbXVzaWN8ZW58MHx8fHwxNzY3MTk2NTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jazz music"
+    },
+    {
+      "id": "gallery-1",
+      "description": "forest.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1531756716853-09a60d38d820?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmb3Jlc3QlMjBwYXRofGVufDB8fHx8MTc2NzIxNjEzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "forest path"
+    },
+    {
+      "id": "gallery-2",
+      "description": "mountains.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1613075019881-f475574c236a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb3VudGFpbiUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3NjcyNDQ0MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain landscape"
+    },
+    {
+      "id": "gallery-3",
+      "description": "city.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1544214036-5aaeb9e32d11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaXR5JTIwc2t5bGluZXxlbnwwfHx8fDE3NjcxNjI3MDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city skyline"
+    },
+    {
+      "id": "gallery-4",
+      "description": "beach.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1476673160081-cf065607f449?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzYW5keSUyMGJlYWNofGVufDB8fHx8MTc2NzI1MDIxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sandy beach"
+    },
+    {
+      "id": "gallery-5",
+      "description": "desert.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1548364504-57247d6f96bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkZXNlcnQlMjBkdW5lc3xlbnwwfHx8fDE3NjcyNTAyMTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desert dunes"
+    },
+    {
+      "id": "gallery-6",
+      "description": "river.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1736102099136-a2067b1026f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYWxtJTIwcml2ZXJ8ZW58MHx8fHwxNzY3MjUwMjEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "calm river"
+    }
+  ]
+}

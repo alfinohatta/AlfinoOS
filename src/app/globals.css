@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 95%; /* #F2F2F2 */
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 207 100% 42%; /* #0078D4 */
+    --primary-foreground: 210 40% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 256 31% 63%; /* #8E7CC3 */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 5.9% 10%;
+    --radius: 0.5rem;
+    --taskbar-accent-bg: 207 100% 42%;
+  }
+
+  .dark {
+    --background: 20 14.3% 4.1%;
+    --foreground: 60 9.1% 97.8%;
+    --card: 24 9.8% 10%;
+    --card-foreground: 60 9.1% 97.8%;
+    --popover: 20 14.3% 4.1%;
+    --popover-foreground: 60 9.1% 97.8%;
+    --primary: 207 100% 42%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 12 6.5% 15.1%;
+    --secondary-foreground: 60 9.1% 97.8%;
+    --muted: 12 6.5% 15.1%;
+    --muted-foreground: 24 5.4% 63.9%;
+    --accent: 256 31% 63%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 60 9.1% 97.8%;
+    --border: 12 6.5% 15.1%;
+    --input: 12 6.5% 15.1%;
+    --ring: 207 100% 42%;
+    --taskbar-accent-bg: 207 100% 42%;
+  }
+
+  .theme-rose { --taskbar-accent-bg: 346.8 77.2% 49.8%; }
+  .theme-green { --taskbar-accent-bg: 142.1 76.2% 36.3%; }
+  .theme-orange { --taskbar-accent-bg: 24.6 95% 53.1%; }
+  .theme-yellow { --taskbar-accent-bg: 47.9 95.8% 53.1%; }
+  .theme-violet { --taskbar-accent-bg: 262.1 83.3% 57.8%; }
+  
+  .theme-black { 
+    --taskbar-accent-bg: 0 0% 0%; 
+    .dark & { --taskbar-accent-bg: 0 0% 100%; }
+  }
+  .theme-white { 
+    --taskbar-accent-bg: 0 0% 100%;
+    .dark & { --taskbar-accent-bg: 0 0% 0%; }
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    @apply h-full;
+  }
+  body {
+    @apply h-full bg-cover bg-center bg-no-repeat text-foreground antialiased;
+    user-select: none;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-background/60 backdrop-blur-2xl saturate-150 border border-white/40;
+  }
+}
