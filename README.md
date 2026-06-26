@@ -9,7 +9,7 @@
 
 **AlfinoOS** is an interactive, web-based portfolio designed to simulate a modern desktop operating system environment, heavily inspired by Windows 11. It serves as a creative and engaging platform to showcase my skills, projects, and professional experience. Rather than a traditional portfolio website, AlfinoOS provides an immersive experience where users can open "applications," explore "files," and interact with a familiar UI, all within their browser.
 
-The project is built with a focus on clean design, fluid animations, and a responsive layout that adapts to various screen sizes.
+The project is built with a focus on clean design, fluid animations, and a responsive layout that adapts to various screen sizes. This is my best project during school.
 
 ### Project Objectives
 
