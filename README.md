@@ -118,7 +118,7 @@ Follow these instructions to get a local copy up and running for development pur
 
 1.  **Clone the repository:**
     ```sh
-    git clone https://github.com/alfinohatta/your-repo-name.git
+    git clone https://github.com/alfinohatta/AlfinoOS.git
     cd your-repo-name
     ```
 
